@@ -1,8 +1,8 @@
 ﻿{
-	"name": "NewMod",
+	"name": "NoACTimeStop",
 	"version_number": "1.0.0",
-	"website_url": "",
-	"description": "Template",
+	"website_url": "https://github.com/Nuxlar/NoACTimeStop/issues",
+	"description": "Makes time progress normally during Solus Wing/Heart fights. Configurable.",
 	"dependencies": [
 		"bbepis-BepInExPack-5.4.2117",
 		"RiskofThunder-HookGenPatcher-1.2.4"
